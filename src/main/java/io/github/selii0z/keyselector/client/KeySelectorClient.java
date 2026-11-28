@@ -4,8 +4,8 @@ import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.neoforge.client.event.*;
 import org.lwjgl.glfw.GLFW;
 public final class KeySelectorClient {
-    private static final KeyMapping CONFIG=new KeyMapping("key.keyselector.config",GLFW.GLFW_KEY_F8,"key.categories.keyselector");
-    private static final KeyMapping OPEN=new KeyMapping("key.keyselector.open",GLFW.GLFW_KEY_K,"key.categories.keyselector");
+    private static final KeyMapping CONFIG=new KeyMapping("key.keyselector.config",GLFW.GLFW_KEY_F7,"key.categories.keyselector");
+    private static final KeyMapping OPEN=new KeyMapping("key.keyselector.open",GLFW.GLFW_KEY_SLASH,"key.categories.keyselector");
     public static void registerKeys(RegisterKeyMappingsEvent event){event.register(CONFIG);event.register(OPEN);}
     @SubscribeEvent public static void onTick(ClientTickEvent.Post event){
         Minecraft mc=Minecraft.getInstance();
