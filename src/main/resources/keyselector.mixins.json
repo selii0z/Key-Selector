@@ -4,8 +4,6 @@
   "package": "io.github.selii0z.keyselector.mixin",
   "compatibilityLevel": "JAVA_21",
   "client": [
-    "KeyboardHandlerMixin",
-    "MouseHandlerMixin",
     "KeyMappingAccessor"
   ],
   "injectors": {
