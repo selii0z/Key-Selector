@@ -9,6 +9,7 @@ import org.slf4j.LoggerFactory;
 public final class Preferences {
     private static final Gson GSON = new GsonBuilder().setPrettyPrinting().create();
     private static final Path FILE = FMLPaths.CONFIGDIR.get().resolve("keyselector.json");
+    public Set<String> enabledCategories = new HashSet<>();
     public int holdMillis = 300;
     public Map<String, Rule> keys = new HashMap<>();
     public static final class Rule {
